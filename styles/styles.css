@@ -1,0 +1,79 @@
+/* Box-sizing for consistent padding and borders */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#pricing-cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pricing {
+    width: 300px;
+    background-color: #fff;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+    text-align: left;
+    border-radius: 8px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.pricing:hover {
+    transform: translateY(-5px);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 20px;
+    color: green;
+    margin-bottom: 15px;
+}
+
+.features {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.features li:last-child {
+    border-bottom: none;
+}
+
+.btn {
+    background: blue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    margin-top: 15px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background: darkblue;
+}
